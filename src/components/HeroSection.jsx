@@ -118,7 +118,7 @@ function HeroSection() {
 absolute top-full left-1/2 -translate-x-1/2 z-50 pt-2
 ${
   isMobile
-    ? openMenu === "institute"
+    ? openMenu === "institute"    
       ? "block"
       : "hidden"
     : "hidden group-hover:block"
@@ -131,34 +131,31 @@ ${
                 </h2>
 
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-6 gap-y-1 text-[14px]">
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
-                    <Info size={16} /> About
-                  </div>
+                  <a href="https://www.nitp.ac.in/Department/CSE/about" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                    <Info size={16} /> 
+                    <span>About</span>
+                  </a>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Others/NITAct" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <Award size={16} />
-                    <a href="https://www.nitp.ac.in/Others/NITAct">
-                      NIT Status and Acts
+                    <span>NIT Status and Acts</span>
                     </a>
-                  </div>
+                 
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
-                    <FileBarChart size={16} /> Reports
-                  </div>
+                  <a href="https://www.nitp.ac.in/Others/Report" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                    <FileBarChart size={16} /> 
+                    <span>Reports</span>
+                  </a>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Institute/Magazine" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <Newspaper size={16} />
-                    <a href="https://www.nitp.ac.in/Institute/Magazine">
-                      Magazine
+                      <span>Magazine</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://drive.google.com/file/d/1Njk4q-iZudKaNHgZ7eYprCfaFKd1BroC/view?usp=sharing" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <CreditCard size={16} />
-                    <a href="https://drive.google.com/file/d/1Njk4q-iZudKaNHgZ7eYprCfaFKd1BroC/view?usp=sharing">
-                      PAN / GST
+                      <span>PAN / GST</span>
                     </a>
-                  </div>
                 </div>
               </div>
             </div>
@@ -190,124 +187,90 @@ ${
                 </h2>
 
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-6 gap-y-1 text-[14px]">
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Administration/Visitor" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <User size={16} />
-                    <a href="https://www.nitp.ac.in/Administration/Visitor">
-                      Visitor
+                      <span>Visitor</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Institute/Director" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <Building size={16} />
-                    <a href="https://www.nitp.ac.in/Institute/Director">
-                      Director
+                      <span>Director</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Administration/CONIT" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <Landmark size={16} />
-                    <a href="https://www.nitp.ac.in/Administration/CONIT">
-                      NITs Council
+                      <span>NITs Council</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Administration/Registrar" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <Briefcase size={16} />
-                    <a href="https://www.nitp.ac.in/Administration/Registrar">
-                      Registrar
+                      <span>Registrar</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Administration/BOG" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <Users size={16} />
-                    <a href="https://www.nitp.ac.in/Administration/BOG">
-                      Board of Governors
+                      <span>Board of Governors</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Administration/Deans" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <Users size={16} />
-                    <a href="https://www.nitp.ac.in/Administration/Deans">
-                      Deans
+                      <span>Deans</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Administration/Senate" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <Scale size={16} />
-                    <a href="https://www.nitp.ac.in/Administration/Senate">
-                      Senate
+                      <span>Senate</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Administration/HOD" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <User size={16} />
-                    <a href="https://www.nitp.ac.in/Administration/HOD">
-                      HoD
+                      <span>HoD</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Administration/Proctorial_Board/cheif-proctor" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <Scale size={16} />
-                    <a href="https://www.nitp.ac.in/Administration/Proctorial_Board/cheif-proctor">
-                      Chief Proctor
+                      <span></span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Administration/CVO" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <User size={16} />
-                    <a href="https://www.nitp.ac.in/Administration/CVO">
-                      Chief Vigilance Officer
+                      <span>Chief Vigilance Officer</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Administration/SUH" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <Users size={16} />
-                    <a href="https://www.nitp.ac.in/Administration/SUH">
-                      Service Unit Heads
+                      <span>Service Unit Heads</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Administration/BWC" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <Scale size={16} />
-                    <a href="https://www.nitp.ac.in/Administration/BWC">
-                      Building Work Committee
+                      <span>Building Work Committee</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Administration/FinanceCommittee" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <Wallet size={16} />
-                    <a href="https://www.nitp.ac.in/Administration/FinanceCommittee">
-                      Finance Committee
+                      <span>Finance Committee</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Administration/Proctorial_Board" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <Shield size={16} />
-                    <a href="https://www.nitp.ac.in/Administration/Proctorial_Board">
-                      Proctorial Board
+                      <span>Proctorial Board</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Department/CSE#" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <FileText size={16} />
-                    <a href="https://www.nitp.ac.in/Department/CSE#">
-                      Committees
+                      <span>Committees</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://drive.google.com/file/d/1-rCS5RsPydppIQKOYVM8qNYK8y4tUTMZ/view?usp=sharing" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <LayoutList size={16} />
-                    <a href="https://drive.google.com/file/d/1-rCS5RsPydppIQKOYVM8qNYK8y4tUTMZ/view?usp=sharing">
-                      Organisation Chart
+                      <span>Organisation Chart</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Department/CSE#" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <LayoutList size={16} />
-                    <a href="https://www.nitp.ac.in/Department/CSE#">
-                      Minutes of Meeting
+                      <span>Minutes of Meeting</span>
                     </a>
-                  </div>
 
                 </div>
               </div>
@@ -340,103 +303,81 @@ ${
                 </h2>
 
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-6 gap-y-1 text-[14px]">
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
-                    <LayoutGrid size={16} /> Departments
-                  </div>
+                  <a href="https://www.nitp.ac.in/Department" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                    <LayoutGrid size={16} /> 
+                    <span>Departments</span>
+                  </a>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Academic/Intranet" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <LayoutDashboard size={16} />
-                    <a href="https://www.nitp.ac.in/Academic/Intranet">
-                      Intranet Portal
+                      <span>Intranet Portal</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Course" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <GraduationCap size={16} />
-                    <a href="https://www.nitp.ac.in/Course">Programmes</a>
-                  </div>
+                    <span>Programmes</span>
+                    </a>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+
+                  <a href="https://www.nitp.ac.in/Academic/Calender" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <CalendarDays size={16} />
-                    <a href="https://www.nitp.ac.in/Academic/Calender">
-                      Academic Calendar
+                      <span>Academic Calendar</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Academic/Curriculam" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <FileText size={16} />
-                    <a href="https://www.nitp.ac.in/Academic/Curriculam">
-                      Rules & Regulations
+                      <span>Rules & Regulations</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Academic/Admission" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <GraduationCap size={16} />
-                    <a href="https://www.nitp.ac.in/Academic/Admission">
-                      Admission
+                      <span>Admission</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Academic/Fee" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <IndianRupee size={16} />
-                    <a href="https://www.nitp.ac.in/Academic/Fee">
-                      Fee Structure
+                      <span>Fee Structure</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Notices/Academic" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <Bell size={16} />
-                    <a href="https://www.nitp.ac.in/Notices/Academic">
-                      Academic Notices
+                      <span>Academic Notices</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="#" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <Award size={16} />
-                      Centre of Excellence
-                  </div>
+                      <span>Centre of Excellence</span>
+                  </a>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Student/Scholarship" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <Award size={16} />
-                    <a href="https://www.nitp.ac.in/Student/Scholarship">
-                      Scholarship
+                      <span>Scholarship</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Academic/Patent" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <BookOpen size={16} />
-                    <a href="https://www.nitp.ac.in/Academic/Patent">
-                      Patents
+                     <span> Patents</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Academic/Publication" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <BookOpen size={16} />
-                    <a href="https://www.nitp.ac.in/Academic/Publication">
-                      Publications
+                      <span>Publications</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Academic/Projects" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <BookOpen size={16} />
-                    <a href="https://www.nitp.ac.in/Academic/Projects">
-                      Projects
+                      <span>Projects</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Academic/BIS" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <BookOpen size={16} />
-                    <a href="https://www.nitp.ac.in/Academic/Projects">
-                      BIS Dashboard
+                      <span>BIS Dashboard</span>
                     </a>
-                  </div>
 
-                  <div className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Academic/Format" className="flex items-center gap-2 px-2 py-1.5 rounded-md hover:bg-gray-100">
                     <BookOpen size={16} />
-                    <a href="https://www.nitp.ac.in/Academic/Projects">
-                      Format of Official Documents
+                      <span>Format of Official Documents</span>
                     </a>
-                  </div>
 
                 </div>
               </div>
@@ -469,40 +410,40 @@ ${
                 </h2>
 
                 <div className="space-y-1 text-[14px]">
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Academic/Faculty&Staff/AllFaculty" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <Users size={16} /> 
-                    <a href="https://www.nitp.ac.in/Academic/Faculty&Staff/AllFaculty">Faculty Directory</a>
-                  </div>
+                    <span>Faculty Directory</span>
+                    </a>
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Academic/Faculty&Staff/AllOfficers" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <UserCheck size={16} /> 
-                    <a href="https://www.nitp.ac.in/Academic/Faculty&Staff/AllOfficers">Officers Directory</a>
-                  </div>
+                    <span>Officers Directory</span>
+                    </a>
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Academic/Faculty&Staff/Others" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <UserCog size={16} /> 
-                    <a href="https://www.nitp.ac.in/Academic/Faculty&Staff/Others">Staff Directory</a>
-                  </div>
+                    <span>Staff Directory</span>
+                    </a>
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://admin.nitp.ac.in/" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <LayoutDashboard size={16} /> 
-                    <a href="https://admin.nitp.ac.in/">Admin Portal</a>
-                  </div>
+                    <span>Admin Portal</span>
+                    </a>
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="http://exam.nitp.ac.in/" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <Laptop size={16} /> 
-                    <a href="http://exam.nitp.ac.in/">Faculty Academic Portal</a>
-                  </div>
+                    <span>Faculty Academic Portal</span>
+                    </a>
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Academic/Faculty&Staff/forms" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <FileText size={16} /> 
-                    <a href="https://www.nitp.ac.in/Academic/Faculty&Staff/forms">Staff Claim Form</a>
-                  </div>
+                    <span>Staff Claim Form</span>
+                    </a>
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Academic/Holidays" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <Calendar size={16} />
-                    <a href="https://www.nitp.ac.in/Academic/Holidays">Holidays / Restricted Holidays</a>
-                  </div>
+                    <span>Holidays / Restricted Holidays</span>
+                    </a>
 
                 </div>
               </div>
@@ -535,75 +476,75 @@ ${
                 </h2>
 
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-8 gap-y-2 text-[14px]">
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Facilities/Hostel" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <Home size={16} /> 
-                    <a href="https://www.nitp.ac.in/Facilities/Hostel">Hostel & Mess</a>
-                  </div>
+                    <span>Hostel & Mess</span>
+                    </a>
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Student/Scholarship" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <Medal size={16} /> 
-                    <a href="https://www.nitp.ac.in/Student/Scholarship">Scholarship</a>
-                  </div>
+                    <span>Scholarship</span>
+                    </a>
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Student/Clubs" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <Users size={16} /> 
-                    <a href="https://www.nitp.ac.in/Student/Clubs">Clubs / Societies</a>
-                  </div>
+                    <span>Clubs / Societies</span>
+                    </a>
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Student/AntiRagging" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <ShieldAlert size={16} />
-                    <a href="https://www.nitp.ac.in/Student/AntiRagging">Anti Ragging</a> 
-                  </div>
+                    <span>Anti Ragging</span>
+                    </a> 
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://mis.nitp.ac.in/Student/UGPG/UGPGRegistrationForm.aspx" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <CreditCard size={16} />
-                    <a href="https://mis.nitp.ac.in/Student/UGPG/UGPGRegistrationForm.aspx">Fee Payment</a> 
-                  </div>
+                    <span>Fee Payment</span>
+                    </a> 
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Facilities/WomanCell" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <Venus size={16} />
-                    <a href="https://www.nitp.ac.in/Facilities/WomanCell">Women Cell</a> 
-                  </div>
+                    <span>Women Cell</span>
+                    </a> 
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Facilities/SCST" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <UserRound size={16} />
-                    <a href="https://www.nitp.ac.in/Facilities/SCST">SC / ST Cell</a> 
-                  </div>
+                    <span>SC / ST Cell</span>
+                    </a> 
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Student/SAC" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <Activity size={16} />
-                    <a href="https://www.nitp.ac.in/Student/SAC">Student Activity Center</a> 
-                  </div>
+                    <span>Student Activity Center</span>
+                    </a> 
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Student/TechFest" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <Cpu size={16} />
-                    <a href="https://www.nitp.ac.in/Student/TechFest">Tech Fest</a> 
-                  </div>
+                    <span>Tech Fest</span>
+                    </a> 
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Student/NSS" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <Users size={16} />
-                    <a href="https://www.nitp.ac.in/Student/NSS">NSS@NITP</a> 
-                  </div>
+                    <span>NSS@NITP</span>
+                    </a> 
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Student/E-Cell" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <Building2 size={16} />
-                    <a href="https://www.nitp.ac.in/Student/E-Cell">E-Cell</a> 
-                  </div>
+                    <span>E-Cell</span>
+                    </a> 
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Student/UnnatBharat" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <Users size={16} />
-                    <a href="https://www.nitp.ac.in/Student/UnnatBharat">Unnat Bharat</a> 
-                  </div>
+                    <span>Unnat Bharat</span>
+                    </a> 
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://mis.nitp.ac.in/" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <Laptop size={16} />
-                    <a href="https://mis.nitp.ac.in/">Academic Portal (New)</a> 
-                  </div>
+                    <span>Academic Portal (New)</span>
+                    </a> 
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="http://exam.nitp.ac.in:9001/default.aspx?ReturnUrl=%2f" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <Laptop size={16} />
-                    <a href="http://exam.nitp.ac.in:9001/default.aspx?ReturnUrl=%2f">Academic Portal (Old)</a> 
-                  </div>
+                    <span>Academic Portal (Old)</span>
+                    </a> 
 
                 </div>
               </div>
@@ -636,45 +577,45 @@ ${
                 </h2>
 
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-x-6 gap-y-1 text-[14px]">
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Facilities/IncubationCenter" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <Building2 size={16} />
-                    <a href="https://www.nitp.ac.in/Facilities/IncubationCenter">Incubation Center</a> 
-                  </div>
+                    <span>Incubation Center</span>
+                    </a> 
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Facilities/ComputerCenter" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <Cpu size={16} />
-                    <a href="https://www.nitp.ac.in/Facilities/ComputerCenter">Computer Center</a> 
-                  </div>
+                    <span>Computer Center</span>
+                    </a> 
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Facilities/MedicalFacilities" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <HeartPulse size={16} />
-                    <a href="https://www.nitp.ac.in/Facilities/MedicalFacilities">Health Center</a> 
-                  </div>
+                    <span>Health Center</span>
+                    </a> 
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Facilities/SportsFacilities" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <Trophy size={16} />
-                    <a href="https://www.nitp.ac.in/Facilities/SportsFacilities">Sports Facilities</a> 
-                  </div>
+                    <span>Sports Facilities</span>
+                    </a> 
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Facilities/Library" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <BookOpen size={16} />
-                    <a href="https://www.nitp.ac.in/Facilities/Library">Library</a> 
-                  </div>
+                    <span>Library</span>
+                    </a> 
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Facilities/Bank" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <Landmark size={16} />
-                    <a href="https://www.nitp.ac.in/Facilities/Bank">Bank</a> 
-                  </div>
+                    <span>Bank</span>
+                    </a> 
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Facilities/Emu" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <Bus size={16} />
-                    <a href="https://www.nitp.ac.in/Facilities/Emu">EMU</a> 
-                  </div>
+                    <span>EMU</span>
+                    </a> 
 
-                  <div className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
+                  <a href="https://www.nitp.ac.in/Facilities/Esu" className="flex items-center gap-3 px-3 py-2 rounded-md hover:bg-gray-100">
                     <Building2 size={16} />
-                    <a href="https://www.nitp.ac.in/Facilities/Esu">ESU</a> 
-                  </div>
+                    <span>ESU</span>
+                    </a> 
 
                 </div>
               </div>
