@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 
 
+
 const Announcements = () => {
   const announcements = [
     { id: 1, text: "Mid Semester Examination schedule released." },
@@ -46,7 +47,7 @@ const Announcements = () => {
           {/* View All Button */}
           <div className="mt-6 text-left">
             <Link
-              to="/announcements"
+              to="/all-announcements"
               className="inline-block px-4 py-2 text-sm font-medium text-white bg-blue-700 rounded-lg hover:bg-blue-600 transition"
             >
               View All Announcements →
